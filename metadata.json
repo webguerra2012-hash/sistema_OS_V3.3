@@ -1,0 +1,8 @@
+{
+  "name": "Frete Express Rio - Gerador de OS",
+  "description": "Sistema profissional para geração e gestão de Ordens de Serviço de transporte e mudança, com inteligência artificial para preenchimento rápido e exportação em PDF.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
